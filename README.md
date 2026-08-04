@@ -1,11 +1,11 @@
 <div align="center">
 
   <!-- Header Banner / Title -->
-  <h1>Hi there, I'm <span style="color: #4AF6C6;">Muhammad Talha</span> 👋</h1>
+  <h1>Hi there, I'm <span style="color: #4AF6C6;">Muhammad Talha</span></h1>
   <p><b>2nd-Year Computer Science Student @ Al Ain University</b></p>
 
   <!-- Status Badge -->
-  <a href="https://github.com/muhdtalha">
+  <a href="https://github.com/muhd-talhacodey">
     <img src="https://img.shields.io/badge/Status-Open%20to%20building%20new%20projects!-success?style=for-the-badge&logo=rocket&logoColor=white&color=00C853" alt="Status" />
   </a>
   
@@ -24,7 +24,7 @@
 
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="60%" align="top">
       <h3>👨‍💻 What kind of person I am ? :) </h3>
       <ul>
         <li> Currently pursuing my B.S. in <b>Computer Science</b> at <b>Al Ain University</b> (Year 2).</li>
@@ -33,7 +33,7 @@
         <li> Goal-driven developer focused on clean code, scalable architecture, and continuous learning.</li>
       </ul>
     </td>
-    <td width="40%" valign="top" align="center">
+    <td width="40%" align="top" align="center">
       <h3>📊 Highlights</h3>
      <img src="https://img.shields.io/badge/Google_Competitions-2x_Winner-4285F4?style=for-the-badge&logo=google&logoColor=white" width="100%" />
       <br /><br />
