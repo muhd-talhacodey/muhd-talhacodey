@@ -27,10 +27,10 @@
     <td width="60%" valign="top">
       <h3>👨‍💻 What kind of person I am ? :) </h3>
       <ul>
-        <li>🎓 Currently pursuing my B.S. in <b>Computer Science</b> at <b>Al Ain University</b> (Year 2).</li>
-        <li>🏆 <b>2x Google Competition Winner</b> — Passionate about solving complex problems and building impactful software.</li>
-        <li>💡 Always exploring modern technologies and <b>open to collaborating on innovative projects</b>.</li>
-        <li>🎯 Goal-driven developer focused on clean code, scalable architecture, and continuous learning.</li>
+        <li> Currently pursuing my B.S. in <b>Computer Science</b> at <b>Al Ain University</b> (Year 2).</li>
+        <li><b>2x Google Competition Winner</b> — Passionate about solving complex problems and building impactful software.</li>
+        <li>Always exploring modern technologies and <b>open to collaborating on innovative projects</b>.</li>
+        <li> Goal-driven developer focused on clean code, scalable architecture, and continuous learning.</li>
       </ul>
     </td>
     <td width="40%" valign="top" align="center">
