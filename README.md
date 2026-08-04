@@ -35,7 +35,7 @@
     </td>
     <td width="40%" valign="top" align="center">
       <h3>📊 Highlights</h3>
-      <img src="[https://img.shields.io/badge/Google_Competitions-2x_Winner-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_Competitions-2x_Winner-4285F4?style=for-the-badge&logo=google&logoColor=white)" width="100%" />
+     <img src="https://img.shields.io/badge/Google_Competitions-2x_Winner-4285F4?style=for-the-badge&logo=google&logoColor=white" width="100%" />
       <br /><br />
       <img src="[https://img.shields.io/badge/Projects-Open_for_Collaboration-2EA44F?style=for-for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Projects-Open_for_Collaboration-2EA44F?style=for-for-the-badge&logo=github&logoColor=white)" width="100%" />
     </td>
