@@ -9,13 +9,13 @@
     <img src="https://img.shields.io/badge/Status-Open%20to%20building%20new%20projects!-success?style=for-the-badge&logo=rocket&logoColor=white&color=00C853" alt="Status" />
   </a>
   
-  <br /><br />
+  <br /> <br />
 
   <!-- Feature Badges -->
   <img src="https://img.shields.io/badge/Education-Al%20Ain%20University-blue?style=flat-square&logo=academicons&logoColor=white" />
-  <img src="https://img.shields.io/badge/Awards-2x%20Google%20Competition%20Winner-FFD700?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Engineering%20%26%20Development-4169E1?style=flat-square" />
-
+  <img src="https://img.shields.io/badge/Awards-2x%20Google%20Competition%20Winner-FFD700?style=flat-square&logo=google&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Focus-AI%20and%20Cyber%20Security-4169E1?style=flat-square" /> 
+  
 </div>
 
 <hr />
